@@ -301,6 +301,43 @@ body { background-color:#070d17 }
 .testi-name { font-family:'Space Grotesk'; font-weight:600; color:var(--accent-2) }
 .testi-role { font-family:'JetBrains Mono'; font-size:.66rem; letter-spacing:.04em; color:var(--faint) }
 @media(max-width:960px){ .testi{padding:2rem 1.4rem 1.6rem} .testi blockquote{font-size:1rem} }
+
+/* ─── IMAGE-BACKED PROJECT CARDS (LinkedIn-featured style) ─── */
+.pc.has-img { isolation:isolate; overflow:hidden; min-height:430px; justify-content:flex-end; background:#070d17 }
+.pc.has-img::before { content:''; position:absolute; inset:0; z-index:-2; background:var(--img) center top / cover no-repeat; opacity:.62; transform:scale(1.01); transition:transform .7s cubic-bezier(.16,1,.3,1), opacity .5s }
+.pc.has-img::after { content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(7,13,23,.10) 0%, rgba(7,13,23,.55) 32%, rgba(7,13,23,.93) 62%, rgba(7,13,23,.98) 100%) }
+.pc.has-img:hover::before { transform:scale(1.06); opacity:.78 }
+.pc.has-img:hover { background:#070d17 }
+.pc.has-img .pc-top { margin-top:auto }
+.pc.has-img .pc-desc { color:#c3cfdb; flex:none }
+.pc.feat.has-img { min-height:470px; align-items:end }
+.pc.feat.has-img::after { background:linear-gradient(90deg, rgba(7,13,23,.97) 0%, rgba(7,13,23,.88) 45%, rgba(7,13,23,.45) 100%), linear-gradient(180deg, transparent 50%, rgba(7,13,23,.9) 100%) }
+.pc.feat.has-img::before { background-position:center; opacity:.7 }
+@media(max-width:960px){ .pc.has-img{min-height:380px} .pc.feat.has-img::after{background:linear-gradient(180deg, rgba(7,13,23,.25) 0%, rgba(7,13,23,.9) 45%, rgba(7,13,23,.98) 100%)} }
+.pc.feat.has-img::before { inset:0 0 0 42%; background-position:left center; opacity:.9;
+  -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 35%); mask-image:linear-gradient(90deg, transparent 0%, #000 35%) }
+.pc.feat.has-img::after { background:linear-gradient(90deg, rgba(7,13,23,.98) 0%, rgba(7,13,23,.92) 45%, rgba(7,13,23,.25) 75%, rgba(7,13,23,.35) 100%), linear-gradient(180deg, transparent 55%, rgba(7,13,23,.85) 100%) }
+@media(max-width:960px){ .pc.feat.has-img::before{inset:0; -webkit-mask-image:none; mask-image:none; opacity:.55} }
+/* v2: header-image cards (no text over screenshot text) */
+.pc.has-img { padding-top:250px; min-height:auto; justify-content:flex-start }
+.pc.has-img .pc-top { margin-top:0 }
+.pc.has-img::before { inset:0 0 auto 0; height:260px; background:var(--img) center top / cover no-repeat; opacity:.95;
+  -webkit-mask-image:linear-gradient(180deg, #000 55%, transparent 100%); mask-image:linear-gradient(180deg, #000 55%, transparent 100%) }
+.pc.has-img::after { inset:0 0 auto 0; height:262px; background:linear-gradient(180deg, rgba(7,13,23,0) 40%, rgba(7,13,23,.9) 100%) }
+.pc.has-img:hover::before { transform:scale(1.04); opacity:1 }
+.pc.has-img .pc-desc { flex:1 }
+.pc.feat.has-img { padding-top:2.4rem; min-height:440px; align-items:center }
+.pc.feat.has-img::before { inset:0 0 0 56%; height:auto; background-position:left center; opacity:.95;
+  -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 22%); mask-image:linear-gradient(90deg, transparent 0%, #000 22%) }
+.pc.feat.has-img::after { inset:0; height:auto; background:linear-gradient(180deg, transparent 60%, rgba(7,13,23,.7) 100%) }
+.pc.feat.has-img > div:nth-of-type(2) { align-self:end }
+@media(max-width:960px){
+  .pc.has-img { padding-top:210px }
+  .pc.has-img::before, .pc.has-img::after { height:220px }
+  .pc.feat.has-img { padding-top:210px }
+  .pc.feat.has-img::before { inset:0 0 auto 0; height:220px; background-position:left top; -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%); mask-image:linear-gradient(180deg,#000 55%,transparent 100%) }
+  .pc.feat.has-img::after { inset:0 0 auto 0; height:222px; background:linear-gradient(180deg, rgba(7,13,23,0) 40%, rgba(7,13,23,.9) 100%) }
+}
 </style>
 </head>
 <body>
@@ -435,7 +472,7 @@ body { background-color:#070d17 }
     </div>
     <div class="proj-grid">
 
-      <a class="pc feat rv" href="https://communities.wa.safeandtogethercoach.com/" target="_blank" rel="noopener">
+      <a class="pc feat rv has-img" style="--img:url('card-safetynexus.jpg')" href="https://communities.wa.safeandtogethercoach.com/" target="_blank" rel="noopener">
         <div>
           <div class="pc-top"><span class="pc-num">// 01 — Featured · @ Ikonic</span><span class="pc-badge live">● Live</span></div>
           <h3 class="pc-title">SafetyNexus — AI Coaching &amp; Case-Mapping Platform</h3>
@@ -453,7 +490,7 @@ body { background-color:#070d17 }
         <div class="pc-bar"></div>
       </a>
 
-      <a class="pc rv" href="https://www.speakingupmentor.com/" target="_blank" rel="noopener">
+      <a class="pc rv has-img" style="--img:url('card-sumai.jpg')" href="https://www.speakingupmentor.com/" target="_blank" rel="noopener">
         <div class="pc-bar"></div>
         <div class="pc-top"><span class="pc-num">// 02</span><span class="pc-badge live">● Live</span></div>
         <h3 class="pc-title">SUMAI — Speaking Up Mentor</h3>
@@ -462,7 +499,7 @@ body { background-color:#070d17 }
         <div class="pc-stat">Live <span>· speakingupmentor.com</span></div>
       </a>
 
-      <a class="pc rv" href="https://huggingface.co/sharybhatti/finetuned-deepseek-finance" target="_blank" rel="noopener">
+      <a class="pc rv has-img" style="--img:url('card-hf.jpg')" href="https://huggingface.co/sharybhatti/finetuned-deepseek-finance" target="_blank" rel="noopener">
         <div class="pc-bar"></div>
         <div class="pc-top"><span class="pc-num">// 03</span><span class="pc-badge">Hugging Face ↗</span></div>
         <h3 class="pc-title">FinSight AI + Fine-tuned DeepSeek 7B</h3>
