@@ -287,6 +287,20 @@ html { background-color:#070d17 }
 body { background-color:#070d17 }
 .nova-wrap > *, .nova-feats > * { min-width:0 }
 .nova-shot .bar .url { min-width:0 }
+
+/* ─── NOVA VIDEO ─── */
+.nova-video { margin-top:1.4rem }
+.nova-video video { width:100%; display:block; border-radius:12px; border:1px solid var(--line-g); background:#070d17; box-shadow:0 30px 70px -30px rgba(0,0,0,.7) }
+/* ─── TESTIMONIALS ─── */
+#testimonials { padding:7rem 0; border-top:1px solid var(--line) }
+.testi-grid { display:grid; grid-template-columns:1fr; gap:1.2rem; max-width:900px }
+.testi { position:relative; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:2.6rem 2.8rem 2.2rem }
+.testi::before { content:'\201C'; position:absolute; top:-.4rem; left:1.6rem; font-family:'Space Grotesk'; font-size:6rem; line-height:1; color:var(--accent); opacity:.35 }
+.testi blockquote { font-size:1.15rem; line-height:1.8; color:var(--text); font-weight:400 }
+.testi figcaption { margin-top:1.4rem; display:flex; flex-direction:column; gap:.2rem }
+.testi-name { font-family:'Space Grotesk'; font-weight:600; color:var(--accent-2) }
+.testi-role { font-family:'JetBrains Mono'; font-size:.66rem; letter-spacing:.04em; color:var(--faint) }
+@media(max-width:960px){ .testi{padding:2rem 1.4rem 1.6rem} .testi blockquote{font-size:1rem} }
 </style>
 </head>
 <body>
@@ -300,6 +314,7 @@ body { background-color:#070d17 }
   <div class="nr">
     <a class="nla" href="#nova">Nova</a>
     <a class="nla" href="#projects">Projects</a>
+    <a class="nla" href="#testimonials">Feedback</a>
     <a class="nla" href="#experience">Experience</a>
     <a class="nla" href="#skills">Stack</a>
     <a class="nhire" href="mailto:shaharyarshabbir348@gmail.com">Hire Me</a>
@@ -358,10 +373,13 @@ body { background-color:#070d17 }
         <p class="nova-note">Talk to it live in your browser · custom domain coming soon</p>
       </div>
       <div class="rv">
-        <a class="nova-shot" href="https://nova.tail146758.ts.net/" target="_blank" rel="noopener">
-          <div class="bar"><span class="cd-r"></span><span class="cd-y"></span><span class="cd-g"></span><span class="url">Nova · AI receptionist and voice agents for small business</span></div>
-          <img src="nova-hero.jpg" alt="Nova — AI receptionist and voice agent, landing page" loading="lazy"/>
-        </a>
+        
+        <div class="nova-video" style="margin-top:0">
+          <video controls preload="none" playsinline poster="nova-demo-poster.jpg">
+            <source src="nova-demo.mp4" type="video/mp4"/>
+          </video>
+          <p class="nova-note">▶ 90-second product walkthrough</p>
+        </div>
       </div>
     </div>
     <div class="nova-feats rv">
@@ -492,6 +510,22 @@ body { background-color:#070d17 }
     </div>
     <div class="proj-foot rv">
       <a class="proj-all" href="https://github.com/sharrybhatti" target="_blank" rel="noopener">More on GitHub: SQL agents, knowledge graphs, CAD automation ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="inner">
+    <div class="rv" style="margin-bottom:3rem">
+      <p class="eyebrow">Feedback</p>
+      <h2 class="sec-title" style="margin-bottom:0">What clients <span class="accent">say</span></h2>
+    </div>
+    <div class="testi-grid rv">
+      <figure class="testi">
+        <blockquote>“Somebody on the second Australia call yesterday said that they had reported some feedback through the mechanism inside the coach, and within 24 hours it was resolved. That was incredible for them. They're not used to that level of response and speed. And I know that is all you.”</blockquote>
+        <figcaption><span class="testi-name">Chris Prouty</span><span class="testi-role">On SafetyNexus · from a recorded client call</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
