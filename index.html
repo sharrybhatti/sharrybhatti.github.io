@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Shaharyar Bhatti — AI Engineer</title>
-<meta name="description" content="Muhammad Shaharyar Bhatti — AI Engineer specialising in production LLM systems, agentic AI, RAG pipelines and enterprise automation. 3+ years shipping real systems."/>
+<title>Shaharyar Bhatti — AI Engineer · Builder of Nova</title>
+<meta name="description" content="Muhammad Shaharyar Bhatti — AI Engineer with 4+ years shipping production LLM agents, RAG platforms and real-time voice AI. Builder of Nova, a live AI receptionist and voice-agent platform."/>
 <meta name="author" content="Muhammad Shaharyar Shabbir Bhatti"/>
-<meta property="og:title" content="Shaharyar Bhatti — AI Engineer"/>
-<meta property="og:description" content="Production LLM systems, agentic AI, RAG pipelines & enterprise automation."/>
-<meta property="og:image" content="IMG-20260921-WA0009.jpg"/>
+<meta property="og:title" content="Shaharyar Bhatti — AI Engineer · Builder of Nova"/>
+<meta property="og:description" content="Production LLM agents, RAG platforms and real-time voice AI. Builder of Nova, a live AI receptionist and voice-agent platform."/>
+<meta property="og:image" content="https://sharrybhatti.github.io/IMG-20260921-WA0009.jpg"/>
+<meta property="og:url" content="https://sharrybhatti.github.io/"/>
 <meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -251,6 +252,41 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
   .cert-grid{grid-template-columns:1fr}
   footer{padding:1.4rem; flex-direction:column; gap:.5rem; text-align:center}
 }
+
+/* ─── NOVA PRODUCT ─── */
+#nova { padding:7rem 0; border-top:1px solid var(--line); position:relative }
+.nova-wrap { display:grid; grid-template-columns:1fr 1.05fr; gap:4rem; align-items:center }
+.nova-brand { display:flex; align-items:center; gap:.8rem; margin-bottom:1.2rem }
+.nova-mark { width:38px; height:38px; border-radius:50%; background:radial-gradient(circle at 35% 35%, #8fa2ff 0%, #4f5fe0 45%, #2b2f8f 100%); box-shadow:0 0 24px rgba(99,115,240,.45) }
+.nova-name { font-family:'Space Grotesk'; font-size:1.9rem; font-weight:700; letter-spacing:-.02em }
+.nova-tag { font-family:'JetBrains Mono'; font-size:.62rem; letter-spacing:.08em; text-transform:uppercase; color:#4ade80; border:1px solid rgba(74,222,128,.4); padding:.22rem .6rem; border-radius:20px }
+.nova-lead { font-size:1.12rem; color:var(--text); line-height:1.7; margin-bottom:1rem }
+.nova-sub { color:var(--muted); font-size:.95rem; line-height:1.85; margin-bottom:1.8rem }
+.nova-shot { display:block; text-decoration:none; position:relative; border-radius:12px; overflow:hidden; border:1px solid var(--line-g); box-shadow:0 40px 90px -30px rgba(0,0,0,.75); background:#0f1a2a; transition:transform .35s }
+.nova-shot:hover { transform:translateY(-3px) }
+.nova-shot .bar { display:flex; align-items:center; gap:.4rem; padding:.6rem .8rem; background:#0f1a2a; border-bottom:1px solid var(--line) }
+.nova-shot .bar span { width:9px; height:9px; border-radius:50% }
+.nova-shot .bar .url { margin-left:.6rem; width:auto; height:auto; border-radius:5px; font-family:'JetBrains Mono'; font-size:.6rem; color:var(--faint); background:rgba(255,255,255,.04); padding:.2rem .7rem; flex:1; overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+.nova-shot img { display:block; width:100%; height:auto }
+.nova-feats { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:3.5rem }
+.nf { background:var(--bg); padding:1.8rem; transition:background .3s }
+.nf:hover { background:var(--panel) }
+.nf-k { font-family:'JetBrains Mono'; font-size:.6rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:.7rem }
+.nf-t { font-size:1.05rem; margin-bottom:.5rem }
+.nf-d { color:var(--muted); font-size:.85rem; line-height:1.7 }
+.nova-ctas { display:flex; gap:.8rem; flex-wrap:wrap }
+.nova-note { font-family:'JetBrains Mono'; font-size:.62rem; color:var(--faint); margin-top:1rem; letter-spacing:.02em }
+.nova-stack { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:1.8rem }
+.proj-grid .pc.feat { grid-column:1 / -1 }
+@media(max-width:960px){
+  .nova-wrap{grid-template-columns:1fr; gap:2.5rem}
+  .nova-feats{grid-template-columns:1fr}
+}
+
+html { background-color:#070d17 }
+body { background-color:#070d17 }
+.nova-wrap > *, .nova-feats > * { min-width:0 }
+.nova-shot .bar .url { min-width:0 }
 </style>
 </head>
 <body>
@@ -262,33 +298,31 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
     <span class="nl-name">Shaharyar Bhatti</span>
   </a>
   <div class="nr">
-    <a class="nla" href="#about">About</a>
-    <a class="nla" href="#skills">Skills</a>
+    <a class="nla" href="#nova">Nova</a>
     <a class="nla" href="#projects">Projects</a>
     <a class="nla" href="#experience">Experience</a>
+    <a class="nla" href="#skills">Stack</a>
     <a class="nhire" href="mailto:shaharyarshabbir348@gmail.com">Hire Me</a>
   </div>
 </nav>
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-bg"></div>
   <div class="hero-l">
-    <div class="pill" style="animation:fadeIn .7s .2s both;opacity:0"><span class="dot"></span> Available · Remote worldwide · Open to relocation</div>
+    <div class="pill" style="animation:fadeIn .7s .2s both;opacity:0"><span class="dot"></span> Open to AI Engineer roles · Remote worldwide · Open to relocation</div>
     <h1 class="hero-name" style="animation:fadeIn .8s .3s both;opacity:0">Muhammad Shaharyar <span class="accent">Bhatti</span></h1>
-    <p class="hero-role" style="animation:fadeIn .8s .42s both;opacity:0">AI Engineer · LLM Systems · Agentic AI</p>
-    <p class="hero-desc" style="animation:fadeIn .8s .54s both;opacity:0">I build <strong>production-grade LLM systems</strong>, agentic multi-agent pipelines &amp; enterprise AI automation. <strong>3+ years</strong> shipping real systems that cut operational overhead up to <strong>90%</strong> and infrastructure costs by <strong>70%</strong>.</p>
+    <p class="hero-role" style="animation:fadeIn .8s .42s both;opacity:0">AI Engineer · LLM Agents · RAG · Real-Time Voice AI</p>
+    <p class="hero-desc" style="animation:fadeIn .8s .54s both;opacity:0">I build <strong>AI systems that run in production</strong>: multi-agent workflows, RAG platforms and real-time voice agents. I'm the builder of <strong>Nova</strong>, a live AI receptionist and voice-agent platform, with <strong>4+ years</strong> of shipping LLM products that cut manual work by up to <strong>90%</strong>.</p>
     <div class="hero-ctas" style="animation:fadeIn .8s .66s both;opacity:0">
-      <button class="btn btn-p" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View Projects →</button>
-      <a class="btn btn-o" href="Shaharyar%20Shabbir%20-%20CV%20-%20AI%20Engineer%20%28General%29.pdf" target="_blank" rel="noopener">Download CV ↓</a>
-      <button class="btn btn-o" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+      <a class="btn btn-p" href="#nova">See Nova →</a>
+      <a class="btn btn-o" href="#projects">Projects</a>
+      <a class="btn btn-o" href="Shaharyar-Shabbir-AI-Engineer-CV.pdf" target="_blank" rel="noopener">Download CV ↓</a>
     </div>
   </div>
   <div class="hero-r" style="animation:fadeIn .9s .4s both;opacity:0">
     <div class="photo-frame">
-      <div class="photo-glow"></div>
       <img src="IMG-20260921-WA0009.jpg" alt="Muhammad Shaharyar Bhatti — AI Engineer"/>
-      <div class="photo-tag"><span class="dot"></span> Rawalpindi, PK</div>
+      <div class="photo-tag"><span class="dot"></span> Rawalpindi, Pakistan · UTC+5</div>
     </div>
   </div>
 </section>
@@ -296,44 +330,50 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
 <!-- STATS -->
 <div class="stats">
   <div class="stats-grid">
-    <div class="stat"><div class="stat-n">3+</div><div class="stat-l">Years in<br>Production AI</div></div>
-    <div class="stat"><div class="stat-n">90%</div><div class="stat-l">Operational<br>Overhead Cut</div></div>
-    <div class="stat"><div class="stat-n">86%</div><div class="stat-l">LLM Domain<br>Accuracy</div></div>
-    <div class="stat"><div class="stat-n">3.47</div><div class="stat-l">CGPA · B.Sc<br>Artificial Intelligence</div></div>
+    <div class="stat"><div class="stat-n">4+</div><div class="stat-l">Years shipping<br>production AI</div></div>
+    <div class="stat"><div class="stat-n">3</div><div class="stat-l">Live AI products<br>I've built</div></div>
+    <div class="stat"><div class="stat-n">90%</div><div class="stat-l">Manual work removed<br>with LLM automation</div></div>
+    <div class="stat"><div class="stat-n">70%</div><div class="stat-l">Voice infrastructure<br>cost cut</div></div>
   </div>
 </div>
 
 <!-- TICKER -->
-<div class="ticker-wrap">
-  <div class="ticker-track">
-    <span class="ticker-item">LangChain</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">LangGraph</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">CrewAI</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">RAG Pipelines</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Agentic AI</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Fine-tuning</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Anthropic Claude</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">AWS Bedrock</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">FastAPI</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">n8n</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">PostgreSQL</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Pinecone</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Docker</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">LangChain</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">LangGraph</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">CrewAI</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">RAG Pipelines</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Agentic AI</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Fine-tuning</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Anthropic Claude</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">AWS Bedrock</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">FastAPI</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">n8n</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">PostgreSQL</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Pinecone</span><span class="ticker-dot">·</span>
-    <span class="ticker-item">Docker</span><span class="ticker-dot">·</span>
+<div class="ticker-wrap"><div class="ticker-track"><span class="ticker-item">LLM Agents</span><span class="ticker-dot">·</span><span class="ticker-item">LangGraph</span><span class="ticker-dot">·</span><span class="ticker-item">RAG</span><span class="ticker-dot">·</span><span class="ticker-item">Real-Time Voice AI</span><span class="ticker-dot">·</span><span class="ticker-item">MCP</span><span class="ticker-dot">·</span><span class="ticker-item">Anthropic Claude</span><span class="ticker-dot">·</span><span class="ticker-item">AWS Bedrock</span><span class="ticker-dot">·</span><span class="ticker-item">FastAPI</span><span class="ticker-dot">·</span><span class="ticker-item">Fine-tuning (LoRA)</span><span class="ticker-dot">·</span><span class="ticker-item">Twilio · Telnyx</span><span class="ticker-dot">·</span><span class="ticker-item">PostgreSQL</span><span class="ticker-dot">·</span><span class="ticker-item">Docker</span><span class="ticker-dot">·</span><span class="ticker-item">LLM Agents</span><span class="ticker-dot">·</span><span class="ticker-item">LangGraph</span><span class="ticker-dot">·</span><span class="ticker-item">RAG</span><span class="ticker-dot">·</span><span class="ticker-item">Real-Time Voice AI</span><span class="ticker-dot">·</span><span class="ticker-item">MCP</span><span class="ticker-dot">·</span><span class="ticker-item">Anthropic Claude</span><span class="ticker-dot">·</span><span class="ticker-item">AWS Bedrock</span><span class="ticker-dot">·</span><span class="ticker-item">FastAPI</span><span class="ticker-dot">·</span><span class="ticker-item">Fine-tuning (LoRA)</span><span class="ticker-dot">·</span><span class="ticker-item">Twilio · Telnyx</span><span class="ticker-dot">·</span><span class="ticker-item">PostgreSQL</span><span class="ticker-dot">·</span><span class="ticker-item">Docker</span><span class="ticker-dot">·</span></div></div>
+
+<!-- NOVA -->
+<section id="nova">
+  <div class="inner">
+    <div class="nova-wrap">
+      <div class="rv">
+        <p class="eyebrow">Product · Built &amp; run by me</p>
+        <div class="nova-brand"><span class="nova-mark"></span><span class="nova-name">Nova</span><span class="nova-tag">● Live</span></div>
+        <p class="nova-lead">An AI receptionist and voice agent for small businesses. Every call answered, every lead called back.</p>
+        <p class="nova-sub">Nova answers a business's phone day and night, books appointments while the caller is on the line, calls new leads back while they're still interested, and emails the owner a summary after every call. I designed and built it end to end: the voice agents, telephony, the web console, billing, and a developer platform with its own API.</p>
+        <div class="nova-stack"><span class="pc-tag">Python</span><span class="pc-tag">FastAPI</span><span class="pc-tag">LLM agents &amp; tools</span><span class="pc-tag">Twilio · Telnyx</span><span class="pc-tag">Speech-to-text · Text-to-speech</span><span class="pc-tag">MCP</span><span class="pc-tag">Docker</span></div>
+        <div class="nova-ctas">
+          <a class="btn btn-p" href="https://nova.tail146758.ts.net/" target="_blank" rel="noopener">Visit Nova ↗</a>
+          <a class="btn btn-o" href="https://nova.tail146758.ts.net/calls" target="_blank" rel="noopener">Hear real calls ↗</a>
+          <a class="btn btn-o" href="https://nova.tail146758.ts.net/developers" target="_blank" rel="noopener">Developer API ↗</a>
+        </div>
+        <p class="nova-note">Talk to it live in your browser · custom domain coming soon</p>
+      </div>
+      <div class="rv">
+        <a class="nova-shot" href="https://nova.tail146758.ts.net/" target="_blank" rel="noopener">
+          <div class="bar"><span class="cd-r"></span><span class="cd-y"></span><span class="cd-g"></span><span class="url">Nova · AI receptionist and voice agents for small business</span></div>
+          <img src="nova-hero.jpg" alt="Nova — AI receptionist and voice agent, landing page" loading="lazy"/>
+        </a>
+      </div>
+    </div>
+    <div class="nova-feats rv">
+      <div class="nf"><p class="nf-k">Inbound</p><h3 class="nf-t">Answers every call, 24/7</h3><p class="nf-d">Picks up evenings, weekends and holidays, answers from the business's own website and documents, and puts urgent calls through to a person.</p></div>
+      <div class="nf"><p class="nf-k">Outbound</p><h3 class="nf-t">Calls leads back</h3><p class="nf-d">Works through new enquiries in calling hours, confirms tomorrow's appointments, chases quotes, and leaves a voicemail when nobody answers.</p></div>
+      <div class="nf"><p class="nf-k">Scheduling</p><h3 class="nf-t">Books while on the line</h3><p class="nf-d">Books into Google Calendar, Outlook, Cal.com or Calendly, then emails a summary after every call: who called, what they want, what to do next.</p></div>
+      <div class="nf"><p class="nf-k">Voices</p><h3 class="nf-t">148 voices, multilingual</h3><p class="nf-d">Natural voices across many accents, Urdu and Arabic included, consent-based voice cloning from a 20-second sample, and A/B tests between voices.</p></div>
+      <div class="nf"><p class="nf-k">Developers</p><h3 class="nf-t">Speech API &amp; MCP server</h3><p class="nf-d">OpenAI-compatible speech and transcription APIs, an MCP server for Claude, Cursor and VS Code, and bring-your-own-LLM agents (OpenAI, Claude, Gemini, Groq, local models).</p></div>
+      <div class="nf"><p class="nf-k">Operations</p><h3 class="nf-t">Built like a real SaaS</h3><p class="nf-d">Per-call latency tracing, CRM sync through webhooks, Zapier and Make, per-second usage billing, and plans from $29 a month with $5 of free credit to start.</p></div>
+    </div>
   </div>
-</div>
+</section>
 
 <!-- ABOUT -->
 <section id="about">
@@ -342,49 +382,26 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
       <div class="rv">
         <p class="eyebrow">About</p>
         <h2 class="sec-title">Engineering AI that <span class="accent">ships.</span></h2>
-        <p class="about-body">I'm an AI Engineer based in Rawalpindi, Pakistan — specialising in <strong>LLM-powered systems</strong>, multi-agent orchestration, and enterprise automation. I turn cutting-edge research into reliable systems that run in production.</p>
-        <p class="about-body">Currently at <strong>Ikonic</strong>, I build multi-tenant, RAG-backed LLM services on <strong>Anthropic Claude</strong> and <strong>AWS Bedrock</strong> — including SafetyNexus, a live real-time AI coaching platform with safety screening, citations, and role-based access control.</p>
-        <p class="about-body">Across 3+ years I've shipped financial-intelligence platforms with fine-tuned models, LangGraph &amp; CrewAI multi-agent systems, and real-time voice agents — consistently cutting operational overhead by up to <strong>90%</strong>.</p>
+        <p class="about-body">I'm an AI Engineer in Rawalpindi, Pakistan, working remotely with teams in the US and Europe. I specialise in <strong>LLM-powered products</strong>: agents that use tools, retrieval that cites its sources, and voice systems that hold a real conversation on the phone.</p>
+        <p class="about-body">At <strong>Ikonic</strong> I'm building <strong>SafetyNexus</strong>, a live multi-tenant coaching platform on <strong>Anthropic Claude</strong> and <strong>AWS Bedrock</strong> with streaming responses, safety screening and citations. Alongside it I built and run <strong>Nova</strong>, an AI receptionist and voice-agent platform for small businesses.</p>
+        <p class="about-body">Before that I built LangGraph multi-agent systems and n8n/FastAPI automation that removed about <strong>90%</strong> of a client's manual work, replaced a commercial voice stack at <strong>70%</strong> lower cost, and fine-tuned <strong>DeepSeek 7B</strong> with LoRA for finance.</p>
         <div class="chips">
-          <span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">CrewAI</span><span class="chip">OpenAI</span><span class="chip">Anthropic Claude</span><span class="chip">HuggingFace</span><span class="chip">FastAPI</span><span class="chip">Docker</span><span class="chip">PostgreSQL</span><span class="chip">Pinecone</span><span class="chip">n8n</span><span class="chip">AWS Bedrock</span><span class="chip">Azure AI</span>
+          <span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">LlamaIndex</span><span class="chip">Anthropic Claude</span><span class="chip">OpenAI</span><span class="chip">AWS Bedrock</span><span class="chip">FastAPI</span><span class="chip">Twilio</span><span class="chip">MCP</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span>
         </div>
       </div>
       <div class="rv">
         <div class="code-card">
           <div class="code-head"><span class="cd-r"></span><span class="cd-y"></span><span class="cd-g"></span></div>
-<span class="cc"># shaharyar.config</span>
+<span class="cc"># shaharyar.py</span>
 <br><span class="ck">class</span> <span class="cv">AIEngineer</span>:
-<br>&nbsp;&nbsp;<span class="cv">name</span>   = <span class="cs">"Shaharyar Bhatti"</span>
-<br>&nbsp;&nbsp;<span class="cv">role</span>   = <span class="cs">"AI Engineer @ Ikonic"</span>
-<br>&nbsp;&nbsp;<span class="cv">loc</span>    = <span class="cs">"Rawalpindi, PK"</span>
-<br>&nbsp;&nbsp;<span class="cv">focus</span>  = [<span class="cs">"LLMs"</span>, <span class="cs">"Agentic AI"</span>, <span class="cs">"RAG"</span>]
-<br>&nbsp;&nbsp;<span class="cv">status</span> = <span class="co">"open_to_work"</span> <span class="cc"># True</span>
+<br>&nbsp;&nbsp;<span class="cv">name</span>     = <span class="cs">"Shaharyar Bhatti"</span>
+<br>&nbsp;&nbsp;<span class="cv">role</span>     = <span class="cs">"AI Engineer @ Ikonic"</span>
+<br>&nbsp;&nbsp;<span class="cv">building</span> = <span class="cs">"Nova"</span> <span class="cc"># AI voice agents</span>
+<br>&nbsp;&nbsp;<span class="cv">focus</span>    = [<span class="cs">"LLM agents"</span>, <span class="cs">"RAG"</span>, <span class="cs">"voice AI"</span>]
+<br>&nbsp;&nbsp;<span class="cv">years</span>    = <span class="co">4</span>
+<br>&nbsp;&nbsp;<span class="cv">open_to</span>  = [<span class="cs">"remote"</span>, <span class="cs">"relocation"</span>]
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="inner">
-    <div class="rv" style="margin-bottom:3rem">
-      <p class="eyebrow">Technical Stack</p>
-      <h2 class="sec-title" style="margin-bottom:0">What I <span class="accent">use</span></h2>
-    </div>
-    <div class="skill-grid rv">
-      <div class="skill-cell"><p class="skill-cat">01 · AI &amp; ML</p><h3 class="skill-name">Core AI</h3>
-        <ul class="skill-list"><li>LLMs &amp; Foundation Models</li><li>RAG Pipelines</li><li>Agentic &amp; Multi-Agent Systems</li><li>Fine-tuning (DeepSeek, BERT)</li><li>Prompt Engineering</li><li>Deep Learning / Transformers</li><li>Model Evaluation &amp; Monitoring</li></ul></div>
-      <div class="skill-cell"><p class="skill-cat">02 · Frameworks</p><h3 class="skill-name">Ecosystem</h3>
-        <ul class="skill-list"><li>LangChain / LangGraph</li><li>LlamaIndex</li><li>CrewAI</li><li>Hugging Face</li><li>OpenAI / Anthropic Claude</li><li>Azure OpenAI / AWS Bedrock</li><li>PyTorch / TensorFlow</li></ul></div>
-      <div class="skill-cell"><p class="skill-cat">03 · Automation</p><h3 class="skill-name">Integrations</h3>
-        <ul class="skill-list"><li>n8n Workflow Automation</li><li>VAPI / Twilio / Retell</li><li>HubSpot &amp; Zoho CRM</li><li>Outlook / LinkedIn API</li><li>Google Workspace</li><li>Firecrawl / SerpAPI</li></ul></div>
-      <div class="skill-cell"><p class="skill-cat">04 · Deployment</p><h3 class="skill-name">Infrastructure</h3>
-        <ul class="skill-list"><li>FastAPI</li><li>Docker / Kubernetes</li><li>CI/CD &amp; Git</li><li>AWS (EC2, Bedrock)</li><li>Azure AI / Vercel</li><li>WebSockets / SSE / REST</li></ul></div>
-      <div class="skill-cell"><p class="skill-cat">05 · Databases</p><h3 class="skill-name">Storage</h3>
-        <ul class="skill-list"><li>PostgreSQL</li><li>Pinecone (Vector DB)</li><li>FAISS</li><li>Supabase</li><li>Cassandra</li><li>SQLite / SQL</li></ul></div>
-      <div class="skill-cell"><p class="skill-cat">06 · Data &amp; Viz</p><h3 class="skill-name">Analytics</h3>
-        <ul class="skill-list"><li>Power BI Dashboards</li><li>Pandas / NumPy</li><li>Matplotlib / Seaborn</li><li>Exploratory Data Analysis</li><li>Python / SQL / C++</li></ul></div>
     </div>
   </div>
 </section>
@@ -400,49 +417,47 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
     </div>
     <div class="proj-grid">
 
-      <!-- FEATURED: SafetyNexus (live) -->
       <a class="pc feat rv" href="https://communities.wa.safeandtogethercoach.com/" target="_blank" rel="noopener">
         <div>
           <div class="pc-top"><span class="pc-num">// 01 — Featured · @ Ikonic</span><span class="pc-badge live">● Live</span></div>
           <h3 class="pc-title">SafetyNexus — AI Coaching &amp; Case-Mapping Platform</h3>
-          <p class="pc-desc">A live real-time AI coaching platform for child-welfare and domestic-abuse caseworkers, built on the Safe &amp; Together methodology. Streaming LLM guidance over SSE with safety/crisis-screening interrupts, inline citations, document parsing, multi-tenant RBAC — powered by Anthropic Claude on AWS Bedrock.</p>
-          <div class="pc-tags"><span class="pc-tag">Anthropic Claude</span><span class="pc-tag">AWS Bedrock</span><span class="pc-tag">RAG</span><span class="pc-tag">SSE Streaming</span><span class="pc-tag">Multi-tenant</span><span class="pc-tag">RBAC</span></div>
+          <p class="pc-desc">A live AI coaching platform for child-welfare and domestic-abuse caseworkers, built on the Safe &amp; Together Model. Streaming LLM guidance over SSE with safety and crisis-screening interrupts, inline citations, PDF/DOCX parsing and automated reports, on multi-tenant services with role-based access, powered by Anthropic Claude on AWS Bedrock.</p>
+          <div class="pc-tags"><span class="pc-tag">Anthropic Claude</span><span class="pc-tag">AWS Bedrock</span><span class="pc-tag">RAG</span><span class="pc-tag">SSE streaming</span><span class="pc-tag">Multi-tenant</span><span class="pc-tag">RBAC</span></div>
           <span class="pc-arrow">Visit live platform ↗</span>
         </div>
         <div>
           <div class="pc-metrics">
-            <div class="pc-metric"><span class="pc-metric-v">24/7</span><span class="pc-metric-l">Real-time coaching</span></div>
             <div class="pc-metric"><span class="pc-metric-v">Live</span><span class="pc-metric-l">In production</span></div>
+            <div class="pc-metric"><span class="pc-metric-v">SSE</span><span class="pc-metric-l">Streaming coaching</span></div>
             <div class="pc-metric"><span class="pc-metric-v">RBAC</span><span class="pc-metric-l">Multi-tenant</span></div>
           </div>
         </div>
         <div class="pc-bar"></div>
       </a>
 
-      <!-- LIVE: SUMAI -->
       <a class="pc rv" href="https://www.speakingupmentor.com/" target="_blank" rel="noopener">
         <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 02 · @ Ikonic</span><span class="pc-badge live">● Live</span></div>
+        <div class="pc-top"><span class="pc-num">// 02</span><span class="pc-badge live">● Live</span></div>
         <h3 class="pc-title">SUMAI — Speaking Up Mentor</h3>
-        <p class="pc-desc">A live, privacy-first conversational AI mentor that helps people think through workplace concerns and prepare for difficult conversations. Role-aware guidance (staff, leader, governance) grounded in evidence-based sources, with voice &amp; text interaction and zero-retention sessions.</p>
-        <div class="pc-tags"><span class="pc-tag">LLM</span><span class="pc-tag">Conversational AI</span><span class="pc-tag">Voice + Text</span><span class="pc-tag">RAG</span><span class="pc-tag">Privacy-First</span></div>
-        <div class="pc-stat">Live <span>· privacy-first AI mentor</span></div>
+        <p class="pc-desc">A privacy-first conversational AI mentor that helps people think through workplace concerns and prepare for difficult conversations: role-aware guidance grounded in evidence-based sources, voice and text, and zero-retention sessions.</p>
+        <div class="pc-tags"><span class="pc-tag">Conversational AI</span><span class="pc-tag">Voice + Text</span><span class="pc-tag">RAG</span><span class="pc-tag">Privacy-first</span></div>
+        <div class="pc-stat">Live <span>· speakingupmentor.com</span></div>
       </a>
 
-      <a class="pc rv" href="https://github.com/sharrybhatti/FinSightAI-app-" target="_blank" rel="noopener">
+      <a class="pc rv" href="https://huggingface.co/sharybhatti/finetuned-deepseek-finance" target="_blank" rel="noopener">
         <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 03</span><span class="pc-badge">GitHub ↗</span></div>
-        <h3 class="pc-title">FinSight AI — Financial Intelligence</h3>
-        <p class="pc-desc">AI platform for banks: document analysis, risk forecasting &amp; automated reporting. Fine-tuned DeepSeek with a BERT judge model, orchestrated via a CrewAI Researcher–Analyst–Reporter pipeline.</p>
-        <div class="pc-tags"><span class="pc-tag">CrewAI</span><span class="pc-tag">DeepSeek Fine-tune</span><span class="pc-tag">BERT Judge</span><span class="pc-tag">LangChain</span></div>
-        <div class="pc-stat">70% <span>faster analysis · 86% accuracy</span></div>
+        <div class="pc-top"><span class="pc-num">// 03</span><span class="pc-badge">Hugging Face ↗</span></div>
+        <h3 class="pc-title">FinSight AI + Fine-tuned DeepSeek 7B</h3>
+        <p class="pc-desc">An AI platform for banks: document analysis, forecasting and risk assessment. DeepSeek 7B fine-tuned with LoRA/PEFT on financial documents and balance-sheet Q&amp;A, evaluated with BERTScore and a BERT judge model.</p>
+        <div class="pc-tags"><span class="pc-tag">LoRA / PEFT</span><span class="pc-tag">CrewAI</span><span class="pc-tag">Evaluation</span><span class="pc-tag">PyTorch</span></div>
+        <div class="pc-stat">0.856 <span>BERTScore F1 · 86% domain accuracy</span></div>
       </a>
 
       <div class="pc rv">
         <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 04</span></div>
+        <div class="pc-top"><span class="pc-num">// 04 · @ Aridian</span></div>
         <h3 class="pc-title">Multi-Agent Report Automation</h3>
-        <p class="pc-desc">A LangGraph pipeline with Financial &amp; Transcription agents that pull data from Microsoft Outlook, synthesise it, and auto-generate and dispatch structured client reports.</p>
+        <p class="pc-desc">A LangGraph pipeline with financial and transcription agents that pulls data from Microsoft Outlook, synthesises it, and generates and sends structured client reports automatically.</p>
         <div class="pc-tags"><span class="pc-tag">LangGraph</span><span class="pc-tag">Outlook API</span><span class="pc-tag">FastAPI</span><span class="pc-tag">PostgreSQL</span></div>
         <div class="pc-stat">80% <span>less manual reporting</span></div>
       </div>
@@ -450,78 +465,33 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
       <div class="pc rv">
         <div class="pc-bar"></div>
         <div class="pc-top"><span class="pc-num">// 05</span></div>
-        <h3 class="pc-title">Cost-Effective AI Calling Agent</h3>
-        <p class="pc-desc">Replaced VAPI with a custom Twilio + OpenAI Realtime voice agent — bidirectional WebSocket audio, sub-second latency, live tool-calling mid-conversation.</p>
+        <h3 class="pc-title">Real-Time AI Calling Agent</h3>
+        <p class="pc-desc">Replaced a Vapi-based stack with a custom Twilio + OpenAI Realtime voice agent: bidirectional WebSocket audio, sub-second responses and live tool calls mid-conversation.</p>
         <div class="pc-tags"><span class="pc-tag">Twilio</span><span class="pc-tag">OpenAI Realtime</span><span class="pc-tag">WebSockets</span><span class="pc-tag">FastAPI</span></div>
-        <div class="pc-stat">70% <span>cost reduction</span></div>
+        <div class="pc-stat">70% <span>lower voice cost</span></div>
       </div>
 
       <div class="pc rv">
         <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 06</span></div>
-        <h3 class="pc-title">Financial P&amp;L Pipeline &amp; Dashboard</h3>
-        <p class="pc-desc">End-to-end reporting pipeline: Gmail API ingestion, pandas preprocessing, a SQLite ledger with SHA-256 dedup, and a live React KPI dashboard — replacing manual QuickBooks reporting for a US client.</p>
-        <div class="pc-tags"><span class="pc-tag">Python</span><span class="pc-tag">Pandas</span><span class="pc-tag">Gmail API</span><span class="pc-tag">React</span></div>
-        <div class="pc-stat">100% <span>automated reporting</span></div>
-      </div>
-
-      <div class="pc rv">
-        <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 07</span></div>
-        <h3 class="pc-title">Enterprise Workflow Automation</h3>
-        <p class="pc-desc">End-to-end n8n pipelines: lead intake, LLM-based decision routing, and automated CRM updates — removing manual operations work across the funnel.</p>
-        <div class="pc-tags"><span class="pc-tag">n8n</span><span class="pc-tag">LLM Routing</span><span class="pc-tag">HubSpot</span><span class="pc-tag">Webhooks</span></div>
-        <div class="pc-stat">90% <span>manual ops removed</span></div>
+        <div class="pc-top"><span class="pc-num">// 06 · @ Aridian</span></div>
+        <h3 class="pc-title">Lead-to-CRM Workflow Automation</h3>
+        <p class="pc-desc">End-to-end lead intake, LLM-based decision routing and CRM updates for a client, built with n8n, FastAPI and LLM agents.</p>
+        <div class="pc-tags"><span class="pc-tag">n8n</span><span class="pc-tag">LLM routing</span><span class="pc-tag">HubSpot</span><span class="pc-tag">Webhooks</span></div>
+        <div class="pc-stat">90% <span>manual work removed</span></div>
       </div>
 
       <a class="pc rv" href="https://github.com/sharrybhatti/Multimodel-RAG" target="_blank" rel="noopener">
         <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 08</span><span class="pc-badge">GitHub ↗</span></div>
-        <h3 class="pc-title">Multimodal RAG Platform</h3>
-        <p class="pc-desc">A multimodal retrieval-augmented generation platform for business &amp; financial experts — grounded, cited responses across text and visual sources.</p>
-        <div class="pc-tags"><span class="pc-tag">RAG</span><span class="pc-tag">Multimodal</span><span class="pc-tag">LlamaIndex</span><span class="pc-tag">Vector Search</span></div>
-        <div class="pc-stat">Multimodal <span>retrieval</span></div>
+        <div class="pc-top"><span class="pc-num">// 07</span><span class="pc-badge">GitHub ↗</span></div>
+        <h3 class="pc-title">Multimodal RAG for Finance</h3>
+        <p class="pc-desc">Retrieval-augmented generation over financial documents that understands text, tables and images, with grounded, cited answers.</p>
+        <div class="pc-tags"><span class="pc-tag">RAG</span><span class="pc-tag">Multimodal</span><span class="pc-tag">Llama 3.2</span><span class="pc-tag">Vector search</span></div>
+        <div class="pc-stat">Text + tables <span>+ images</span></div>
       </a>
-
-      <a class="pc rv" href="https://github.com/sharrybhatti/Social-Platforms-Scrapping-and-Intelligent-SQL-Agent" target="_blank" rel="noopener">
-        <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 09</span><span class="pc-badge">GitHub ↗</span></div>
-        <h3 class="pc-title">Intelligent SQL Agent</h3>
-        <p class="pc-desc">An LLM agent that scrapes social platforms and answers natural-language questions by autonomously generating, validating, and running SQL against the collected data.</p>
-        <div class="pc-tags"><span class="pc-tag">LLM Agents</span><span class="pc-tag">Text-to-SQL</span><span class="pc-tag">Python</span></div>
-        <div class="pc-stat">NL → <span>SQL automation</span></div>
-      </a>
-
-      <div class="pc rv">
-        <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 10</span></div>
-        <h3 class="pc-title">Voice + Chat RAG Agent</h3>
-        <p class="pc-desc">A 24/7 assistant with RAG over company knowledge bases, serving both voice and chat with real-time, accurate, guard-railed responses.</p>
-        <div class="pc-tags"><span class="pc-tag">RAG</span><span class="pc-tag">LlamaIndex</span><span class="pc-tag">LangChain</span><span class="pc-tag">VAPI</span></div>
-        <div class="pc-stat">70% <span>queries automated</span></div>
-      </div>
-
-      <a class="pc rv" href="https://github.com/sharrybhatti/Knowledge-Graph-Relationship-Builder" target="_blank" rel="noopener">
-        <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 11</span><span class="pc-badge">GitHub ↗</span></div>
-        <h3 class="pc-title">Knowledge-Graph Builder</h3>
-        <p class="pc-desc">Upload an image and an LLM parses the text, updates a knowledge graph, and auto-builds relationships between extracted entities.</p>
-        <div class="pc-tags"><span class="pc-tag">Knowledge Graphs</span><span class="pc-tag">LLM Parsing</span><span class="pc-tag">OCR</span></div>
-        <div class="pc-stat">Auto <span>entity linking</span></div>
-      </a>
-
-      <div class="pc rv">
-        <div class="pc-bar"></div>
-        <div class="pc-top"><span class="pc-num">// 12</span></div>
-        <h3 class="pc-title">InsightAI — Self-Service ML</h3>
-        <p class="pc-desc">A no-code data-science platform: CSV upload, preprocessing, visualisation, and training of Linear Regression, KNN &amp; Logistic Regression with interactive evaluation.</p>
-        <div class="pc-tags"><span class="pc-tag">Scikit-learn</span><span class="pc-tag">Streamlit</span><span class="pc-tag">Pandas</span></div>
-        <div class="pc-stat">50% <span>faster ML access</span></div>
-      </div>
 
     </div>
     <div class="proj-foot rv">
-      <a class="proj-all" href="https://github.com/sharrybhatti" target="_blank" rel="noopener">View all repositories on GitHub ↗</a>
+      <a class="proj-all" href="https://github.com/sharrybhatti" target="_blank" rel="noopener">More on GitHub: SQL agents, knowledge graphs, CAD automation ↗</a>
     </div>
   </div>
 </section>
@@ -537,12 +507,12 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
       <div class="tl-row">
         <div class="tl-side"><div class="tl-dot"></div><div class="tl-year">2026</div><div class="tl-period">JUN 2026 — PRESENT</div></div>
         <div class="tl-body">
-          <h3 class="tl-role">AI Engineer (Mid-Senior)</h3>
+          <h3 class="tl-role">AI Engineer</h3>
           <p class="tl-company">Ikonic · Remote</p>
           <ul class="tl-buls">
-            <li>Built <strong>SafetyNexus</strong>, an AI coaching &amp; case-mapping platform for child-welfare and domestic-abuse caseworkers, on Anthropic Claude + AWS Bedrock.</li>
-            <li>Engineered real-time streaming LLM coaching via <strong>SSE</strong> — with safety/crisis-screening interrupts, inline citations, and document parsing (PDF/DOCX).</li>
-            <li>Built scalable multi-tenant services with vector-based retrieval (<strong>RAG</strong>), secure session tracking, and role-based access control (RBAC).</li>
+            <li>Building <strong>SafetyNexus</strong>, a live AI coaching and case-mapping platform for child-welfare and domestic-abuse caseworkers, on Anthropic Claude and AWS Bedrock.</li>
+            <li>Real-time streaming LLM coaching over <strong>SSE</strong> with safety and crisis-screening interrupts, inline citations, PDF/DOCX parsing and automated report generation.</li>
+            <li>Multi-tenant services with vector retrieval (<strong>RAG</strong>), secure session tracking and role-based access control.</li>
           </ul>
         </div>
       </div>
@@ -550,12 +520,12 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
         <div class="tl-side"><div class="tl-dot" style="background:var(--accent-2)"></div><div class="tl-year" style="color:var(--accent-2)">2024</div><div class="tl-period">AUG 2024 — JUN 2026</div></div>
         <div class="tl-body">
           <h3 class="tl-role">AI Engineer</h3>
-          <p class="tl-company">Aridian Technologies · Rawalpindi</p>
+          <p class="tl-company">Aridian Technologies</p>
           <ul class="tl-buls">
-            <li>Designed production AI automation pipelines (n8n, FastAPI, LLM agents), eliminating <strong>90%</strong> of manual operations.</li>
-            <li>LangGraph multi-agent financial analyst cut manual analysis time by <strong>60%</strong> via automated trend analysis, risk assessment and reporting.</li>
-            <li>Real-time PostgreSQL pipelines improved decision speed by <strong>40%</strong>.</li>
-            <li>AI voice assistant for flight booking at <strong>95% accuracy</strong> (STT/TTS, HubSpot, webhooks, n8n); cut handling time 50%.</li>
+            <li>Production AI automation with n8n, FastAPI and LLM agents that removed about <strong>90%</strong> of a client's manual work.</li>
+            <li>A <strong>LangGraph</strong> multi-agent financial analyst (research, analysis and reporting agents) that cut manual analysis time by <strong>60%</strong>.</li>
+            <li>Real-time PostgreSQL pipelines for automated querying and reporting, giving <strong>40%</strong> faster decisions.</li>
+            <li>An AI voice assistant for flight booking and cancellation (STT/TTS, HubSpot, webhooks) at <strong>95% accuracy</strong>, halving handling time.</li>
           </ul>
         </div>
       </div>
@@ -563,24 +533,57 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
         <div class="tl-side"><div class="tl-dot" style="background:var(--faint);box-shadow:none"></div><div class="tl-year" style="color:var(--muted)">2023</div><div class="tl-period">MAY 2023 — JUL 2024</div></div>
         <div class="tl-body">
           <h3 class="tl-role">Associate AI Engineer</h3>
-          <p class="tl-company">ZIYVO · Remote</p>
+          <p class="tl-company">ZIYVO</p>
           <ul class="tl-buls">
-            <li>Built Generative AI solutions: Q&amp;A systems, document-extraction pipelines, and AI-driven automation for enterprise clients.</li>
-            <li>Custom LLM pipelines &amp; REST integrations cut client operational costs by <strong>30%</strong> and improved satisfaction by 25%.</li>
+            <li>Generative AI products for enterprise clients: Q&amp;A systems, document-extraction pipelines and automation workflows.</li>
+            <li>Custom LLM pipelines and REST integrations that cut client operating costs by <strong>30%</strong>.</li>
           </ul>
         </div>
       </div>
       <div class="tl-row">
-        <div class="tl-side"><div class="tl-dot" style="background:var(--faint);box-shadow:none"></div><div class="tl-year" style="color:var(--muted);font-size:1.6rem">2021</div><div class="tl-period">SEP 2021 — JUL 2025</div></div>
+        <div class="tl-side"><div class="tl-dot" style="background:var(--faint);box-shadow:none"></div><div class="tl-year" style="color:var(--muted)">2022</div><div class="tl-period">MAY 2022 — APR 2023</div></div>
         <div class="tl-body">
-          <h3 class="tl-role">B.Sc. Artificial Intelligence</h3>
-          <p class="tl-company">IQRA University · Islamabad · CGPA 3.47 / 4.00</p>
+          <h3 class="tl-role">Junior Machine Learning Engineer</h3>
+          <p class="tl-company">Dice Analytics</p>
           <ul class="tl-buls">
-            <li>Specialised in machine learning, deep learning, NLP, and AI systems design.</li>
-            <li>Built FinSight AI and InsightAI as production-grade capstone projects.</li>
+            <li>Trained classification, regression and NLP models; built Python data pipelines and helped deploy models to production.</li>
           </ul>
         </div>
       </div>
+      <div class="tl-row">
+        <div class="tl-side"><div class="tl-dot" style="background:var(--faint);box-shadow:none"></div><div class="tl-year" style="color:var(--muted);font-size:1.6rem">B.Sc.</div><div class="tl-period">ARTIFICIAL INTELLIGENCE</div></div>
+        <div class="tl-body">
+          <h3 class="tl-role">B.Sc. Artificial Intelligence</h3>
+          <p class="tl-company">Iqra University · Islamabad · CGPA 3.34 / 4.00</p>
+          <ul class="tl-buls">
+            <li>Machine learning, deep learning, NLP and AI systems design. FinSight AI was built as the capstone project.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="inner">
+    <div class="rv" style="margin-bottom:3rem">
+      <p class="eyebrow">Technical Stack</p>
+      <h2 class="sec-title" style="margin-bottom:0">What I <span class="accent">use</span></h2>
+    </div>
+    <div class="skill-grid rv">
+      <div class="skill-cell"><p class="skill-cat">01 · LLMs &amp; Agents</p><h3 class="skill-name">Agentic AI</h3>
+        <ul class="skill-list"><li>LangGraph / LangChain</li><li>LlamaIndex / CrewAI</li><li>Tool &amp; function calling</li><li>MCP servers</li><li>Prompt engineering &amp; evals</li></ul></div>
+      <div class="skill-cell"><p class="skill-cat">02 · Retrieval</p><h3 class="skill-name">RAG</h3>
+        <ul class="skill-list"><li>Embeddings &amp; chunking</li><li>Pinecone / FAISS</li><li>Citations &amp; grounding</li><li>Multi-tenant retrieval</li><li>Multimodal documents</li></ul></div>
+      <div class="skill-cell"><p class="skill-cat">03 · Voice</p><h3 class="skill-name">Real-Time Voice AI</h3>
+        <ul class="skill-list"><li>Twilio / Telnyx telephony</li><li>OpenAI Realtime API</li><li>Speech-to-text / text-to-speech</li><li>WebSockets / SSE streaming</li><li>Latency tracing</li></ul></div>
+      <div class="skill-cell"><p class="skill-cat">04 · Models</p><h3 class="skill-name">Providers &amp; Training</h3>
+        <ul class="skill-list"><li>Anthropic Claude / OpenAI / Gemini</li><li>AWS Bedrock / Azure OpenAI</li><li>Hugging Face / PyTorch</li><li>LoRA / PEFT fine-tuning</li><li>BERTScore &amp; judge-model evals</li></ul></div>
+      <div class="skill-cell"><p class="skill-cat">05 · Engineering</p><h3 class="skill-name">Backend &amp; Cloud</h3>
+        <ul class="skill-list"><li>Python / FastAPI</li><li>PostgreSQL / SQL</li><li>Docker / Kubernetes</li><li>AWS / Azure / CI/CD</li><li>REST APIs &amp; webhooks</li></ul></div>
+      <div class="skill-cell"><p class="skill-cat">06 · Automation</p><h3 class="skill-name">Integrations</h3>
+        <ul class="skill-list"><li>n8n / Zapier / Make</li><li>HubSpot &amp; CRM sync</li><li>Outlook &amp; Gmail APIs</li><li>Google &amp; Outlook calendars</li><li>React dashboards</li></ul></div>
     </div>
   </div>
 </section>
@@ -590,25 +593,25 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
   <div class="inner">
     <div class="rv"><p class="eyebrow">Learning</p><h2 class="sec-title" style="margin-bottom:0"><span class="accent">Certifications</span></h2></div>
     <div class="cert-grid rv">
-      <div class="cert-card"><p class="cert-org">DeepLearning.AI · Oct 2025</p><h3 class="cert-name">Building AI Voice Agents for Production</h3><p class="cert-detail">Pipecat, WebRTC, real-time voice AI system design and deployment</p></div>
-      <div class="cert-card"><p class="cert-org">LangGraph · 2025</p><h3 class="cert-name">Long-Term Agentic Memory with LangGraph</h3><p class="cert-detail">Semantic, episodic &amp; procedural memory-augmented AI agent architectures</p></div>
-      <div class="cert-card"><p class="cert-org">LinkedIn Learning · May 2024</p><h3 class="cert-name">Data Analytics &amp; Power BI Modeling</h3><p class="cert-detail">Excel, Power BI, data modeling, EDA, and dashboard optimization</p></div>
+      <div class="cert-card"><p class="cert-org">DeepLearning.AI · 2025</p><h3 class="cert-name">Building AI Voice Agents for Production</h3><p class="cert-detail">Real-time voice AI system design and deployment</p></div>
+      <div class="cert-card"><p class="cert-org">DeepLearning.AI · 2025</p><h3 class="cert-name">Long-Term Agentic Memory with LangGraph</h3><p class="cert-detail">Semantic, episodic and procedural memory for AI agents</p></div>
+      <div class="cert-card"><p class="cert-org">Hugging Face</p><h3 class="cert-name">Published model: DeepSeek 7B for finance</h3><p class="cert-detail">LoRA fine-tune on financial documents · huggingface.co/sharybhatti</p></div>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="c-glow"></div>
   <div class="c-inner inner rv">
     <p class="eyebrow" style="justify-content:center">Open to Opportunities</p>
     <h2 class="c-big">Let's <span class="accent">build.</span></h2>
-    <p class="c-sub">Available for AI Engineer roles, freelance builds, and collaborations. Based in Rawalpindi — fully remote-ready worldwide, open to relocation.</p>
+    <p class="c-sub">Open to AI Engineer roles, remote worldwide or with relocation, and to building voice-AI and LLM products with your team. Available on one month's notice.</p>
     <div class="c-links">
-      <a class="c-link" href="https://www.linkedin.com/in/shaharyar-bhatti-73814030b" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+      <a class="c-link" href="https://www.linkedin.com/in/shaharyar-shabbir-73814030b/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
       <a class="c-link" href="https://github.com/sharrybhatti" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>GitHub</a>
       <a class="c-link" href="https://huggingface.co/sharybhatti" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.037 4.5c.95 0 1.72.77 1.72 1.72s-.77 1.72-1.72 1.72-1.72-.77-1.72-1.72.77-1.72 1.72-1.72zM8.5 7.5c.69 0 1.25.56 1.25 1.25S9.19 10 8.5 10s-1.25-.56-1.25-1.25S7.81 7.5 8.5 7.5zm7 0c.69 0 1.25.56 1.25 1.25S16.19 10 15.5 10s-1.25-.56-1.25-1.25S14.81 7.5 15.5 7.5zM12 11c2.76 0 5 1.79 5 4s-2.24 4-5 4-5-1.79-5-4 2.24-4 5-4z"/></svg>Hugging Face</a>
-      <a class="c-link" href="Shaharyar%20Shabbir%20-%20CV%20-%20AI%20Engineer%20%28General%29.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>Download CV</a>
+      <a class="c-link" href="https://nova.tail146758.ts.net/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3"/></svg>Nova</a>
+      <a class="c-link" href="Shaharyar-Shabbir-AI-Engineer-CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>Download CV</a>
     </div>
     <a class="c-email" href="mailto:shaharyarshabbir348@gmail.com">shaharyarshabbir348@gmail.com</a>
   </div>
@@ -616,16 +619,15 @@ footer { padding:1.6rem 3.5rem; border-top:1px solid var(--line); display:flex; 
 
 <footer>
   <p class="foot-txt">© 2026 <span>Shaharyar Bhatti</span> · AI Engineer · Rawalpindi, Pakistan</p>
-  <p class="foot-txt">Built with <span>precision</span></p>
+  <p class="foot-txt">Builder of <span>Nova</span></p>
 </footer>
 
 <script>
-window.addEventListener('scroll', () =>
-  document.getElementById('navbar').classList.toggle('solid', scrollY > 50));
-const ro = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); ro.unobserve(e.target); } }), { threshold:.08 });
+window.addEventListener('scroll', () => document.getElementById('navbar').classList.toggle('solid', scrollY > 50));
+const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ro.unobserve(e.target); } }), { threshold: .08 });
 document.querySelectorAll('.rv').forEach(el => ro.observe(el));
-const go = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.querySelectorAll('.skill-cell,.pc,.cert-card,.tl-row').forEach((c,i)=>setTimeout(()=>c.classList.add('rv','on'), i*70)); go.unobserve(e.target); } }), { threshold:.04 });
-document.querySelectorAll('.skill-grid,.proj-grid,.cert-grid,.timeline').forEach(el => go.observe(el));
+const go = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.querySelectorAll('.skill-cell,.pc,.cert-card,.tl-row,.nf').forEach((c, i) => setTimeout(() => c.classList.add('rv', 'on'), i * 70)); go.unobserve(e.target); } }), { threshold: .04 });
+document.querySelectorAll('.skill-grid,.proj-grid,.cert-grid,.timeline,.nova-feats').forEach(el => go.observe(el));
 </script>
 </body>
 </html>
